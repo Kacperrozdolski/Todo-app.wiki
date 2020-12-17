@@ -1,5 +1,3 @@
-# Todo-app
-***
 
 ### Open in google chrome.
 ![](https://raw.githubusercontent.com/Kacperrozdolski/Todo-app/master/Wiki/1.png)
